@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#9b82c4"/>
+      <stop offset=".6" stop-color="#edb4dc"/>
+      <stop offset="1" stop-color="#f6d5bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="420" fill="#f1e7f7"/>
+  <rect x="24" y="24" width="872" height="372" rx="19" fill="url(#dusk)"/>
+  <circle cx="717" cy="106" r="43" fill="#fff0d2"/>
+  <g fill="#fff8e9">
+    <path d="m133 82 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+    <path d="m397 73 4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="m834 186 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+    <circle cx="297" cy="139" r="4"/><circle cx="611" cy="66" r="4"/>
+  </g>
+  <path d="M24 296q211-75 435-3t437-5v108H24z" fill="#8376a9"/>
+  <path d="M24 330q220-53 430 10t442-3v59H24z" fill="#58658a"/>
+  <g>
+    <path d="M282 329q7-93 73-99 69 3 80 99z" fill="#4d516f"/>
+    <path d="M294 244q2-57 61-61 57 4 60 66v52q-15 35-61 34-51-2-61-39z" fill="#f0cbb8"/>
+    <path d="M291 245q0-66 64-69 73 0 75 73l-22 17-9-47-43-17-47 21-1 77-18-24z" fill="#573e6e"/>
+    <path d="M318 225q25-35 60-34l-2 33-50 13z" fill="#e8c977"/>
+    <path d="M321 264h14v5h-14zm44 0h14v5h-14z" fill="#40394e"/>
+    <path d="M341 289q12 8 23 0" fill="none" stroke="#b56e82" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M483 329q9-90 72-97 67 5 79 97z" fill="#6b4c91"/>
+    <path d="M498 244q0-54 57-61 58 5 61 65v54q-15 34-60 33-47-1-58-38z" fill="#f1cbbb"/>
+    <path d="M492 239q8-61 65-62 70 2 72 69l-24 18-8-45-39-22-46 22-4 66-19-24z" fill="#5b4c78"/>
+    <path d="m536 194 24-22 24 22-24 18z" fill="#68d9f0"/>
+    <path d="M520 264h14v5h-14zm44 0h14v5h-14z" fill="#40394e"/>
+    <path d="M541 289q12 8 23 0" fill="none" stroke="#b56e82" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M352 302q54 52 102 0" fill="none" stroke="#ffd98c" stroke-linecap="round" stroke-width="4" stroke-dasharray="2 12"/>
+  <path d="M175 359q91-20 174 0m238-8q87-23 169 0" fill="none" stroke="#d4d8ed" stroke-linecap="round" stroke-width="5" opacity=".65"/>
+</svg>

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Hannah Kirstelle M. Broqueza</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+    font-family:'Times New Roman', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e2ceff;
+    color: #333;
+    border: 5px solid white; /* White border around the entire page */
+}
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 50px;
+    background: white;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.1);
+    border-radius: 50px;
+    border: 5px solid rgb(159, 123, 242); /* White border around the content */
+}
+    /* Header */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #835ddc;
+      color: #fff;
+      padding: 2rem;
+      z-index: 1000;
+      text-align: center;
+    }
+
+    header nav a {
+      color: rgb(160, 206, 255);
+      text-decoration: none;
+      font-size: 1.2rem;
+      margin: 0 1rem;
+    }
+
+    header nav a:hover {
+      color: #7fcaff;
+    }
+
+    /* Home Section */
+    .hero {
+      height: 120vh;
+      background: url('assets/placeholder.svg') no-repeat center center/cover;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding-top: 5rem; /* Offset for header */
+    }
+
+    .hero img {
+      width: 400px;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-right: 2rem;
+    }
+
+    .hero .text h1 {
+      font-size: 3.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero button {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      background: #9bd0ff;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero button:hover {
+      background: #98b8ff;
+    }
+    
+    /* Add any additional styles below here for other sections */
+
+    section {
+      padding: 2rem;
+      margin-top: 5rem; /* Make sure sections don't overlap header */
+    }
+    footer {
+            text-align: center;
+            padding: 50px;
+            background: #9d52ff;
+            color: rgb(0, 0, 0);
+            margin-bottom: 20px;
+        }
+/* Animation for fading in text */
+@keyframes fadeInText {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.hero .text h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  opacity: 0;
+  animation: fadeInText 1.5s ease-out 0.5s forwards; /* Fade-in effect for h1 */
+}
+
+.hero p {
+  font-size: 1.5rem;
+  opacity: 0;
+  animation: fadeInText 2s ease-out 1s forwards; /* Delay fade-in effect for paragraph */
+}
+  </style>
+</head>
+<body>
+  <style>
+  /* Animation for fading in text */
+  @keyframes fadeInText {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  
+  .hero .text h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeInText 1.5s ease-out 0.5s forwards; /* Fade-in effect for h1 */
+  }
+  
+  .hero p {
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: fadeInText 2s ease-out 1s forwards; /* Delay fade-in effect for paragraph */
+  }
+    </style>
+  
+  <!-- Header Navigation -->
+  <header>
+    <nav>
+      <h2>My Portfolio</h2>
+      <a href="#About Me">About Me</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section class="hero" id="heroSection">
+    <img src="assets/placeholder.svg" alt="Photo not included in this shared version">
+    <div class="text">
+      <h1>Hello, I'm Hannah Kirstelle M. Broqueza</h1>
+      <p>Web Developer and Designer|Self tought Digital Artist</p>
+      <button onclick="window.location.href='#about'">Learn More</button>
+    </div>
+  </section>
+  <!-- Other Sections of Your Website -->
+  <section id="About Me">
+    <h1>About Me</h1>
+    <p><h2>I'm an IT-MAWD student, focused on Mobile App and Web Development under the guidance of Sir Akeem. I'm an Self-taught in animation and digital arts, I also have experience in coding in robotics and conducting a complex research papers from my junior high years. I'm also  Goal Driven and passionate, I enjoy listening to music, photography and exploring the world of tech and creativity .</h2></p>
+  </section>
+  <section id="about"> <p><h2> Other things I can Also do... </h2></p></section>
+  <section>
+    <div class="achievement-images">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg" alt="Photo not included in this shared version" class="achievement-image">
+      <img src="assets/placeholder.svg" alt="Photo not included in this shared version" class="achievement-image">
+    </div>
+    </div>
+  </section>
+</div>
+<style>
+  /* Container for the achievement images */
+  .achievement-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem; /* Space between images */
+  }
+
+  /* Style for the images */
+  .achievement-image {
+    width: 5rem; /* Small width */
+    height: 10rem; /* Small height */
+    object-fit: cover; /* Ensures images fit within the box */
+    border-radius: 8px; /* Optional rounded corners */
+    border: 1px solid #ddd; /* Optional border for clarity */
+  }
+</style>
+</div>
+  <div class="container"id="projects">
+    <h2>Projects/Work Showcase</h2>
+    <p>Welcome to my project showcase! As a senior high IT-MAWD student, I’m passionate about mobile app and web development, along with animation and digital arts. Each project reflects my dedication to learning and applying new skills. I hope you enjoy exploring my work as much as I enjoyed creating it!</p>
+
+    <!-- Small Buttons for Navigation -->
+    <div class="project-buttons" style="text-align: center; margin-top: 20px;">
+        <a href="#project1" style="color:#26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 1</a>
+        <a href="#project2" style="color: #26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 2</a>
+        <a href="#project3" style="color: #26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 3</a>
+        <a href="#project4" style="color: #26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 4</a>
+        <a href="#project5" style="color: #26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 5</a>
+        <a href="#project6" style="color: #26004b; font-size: 16px; background-color: #e3cbff; padding: 8px 20px; border-radius: 50px; text-decoration: none; margin: 5px;">Project 6</a>
+</div>
+<!-- Sample Project Sections -->
+<div id="project1" class="container" style="margin-top: 50px;">
+  <h2>Project 1</h2>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab07_HKBro</title>
+  <style>
+      /* Style for the body */
+      body {
+          font-family: 'Impact', 'Cooper Black', sans-serif;
+          text-align: center;
+          color: rgb(45, 24, 74); 
+      }
+
+      /* Style for the paragraph */
+      p {
+          font-variant: normal;
+          font-size: 20px; /* Use pixel value instead of 'large' */
+          font-family: 'Times New Roman', serif;
+          font-style: italic;
+          text-align: left;
+          font-weight: bold; /* Ensure bold works */
+      }
+  </style>
+</head>
+<body>
+  <h1>My Experiences in this Program</h1>
+  <p>My experience in this program had understandings and skills in web development, even though I might have struggled a lot understanding web development but as I progressed little by little I started to understand more about it one of my struggles was to understand how to make an code without any error's but I enjoyed learning and understanding of it's use and purpose and I'm willing to lear more about coding even more. 
+  </p>
+</body>
+</html>
+</div>
+
+<div id="project2" class="container" style="margin-top: 50px;">
+  <h2>Project 2</h2>
+  <!DOCTYPE html>
+<html>
+<head> 
+
+   <meta charset="UTF-8"/>
+   <title>HTML LINK</title>
+  <style>
+      a {
+          color: #a400a7;
+          font-size: 24px;
+          background-color:#004773;
+          padding: 3px 3px;
+          border-radius: 1px;
+      }
+          a:hover {
+              background-color:#370175;
+           }
+       </style>
+  </head>
+  <body>
+      <a href="https://youtu.be/G94iWsLael8?si=bC5TGBffSxslrlBH" target="_blank" rel="noopener noreferrer">Watch the project video ?</a>
+      ← Click me ←</a>
+      </body>
+      </html>
+</div>
+
+<div id="project3" class="container" style="margin-top: 50px;">
+  <h2>Project 3</h2>
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Extended Registration Form</title>
+  <style>
+  #project3{
+  margin-top: 30px;
+  padding: 20px;
+  background-image: url('assets/placeholder.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+      h3 {
+          text-align: center;
+          color: #b6c2ff;
+      }
+
+      table {
+          width: 100%;
+      }
+
+      input[type="text"], input[type="email"], input[type="password"], input[type="tel"], input[type="date"] {
+          width: 100%;
+          padding: 10px;
+          border: 1px solid #ccc;
+          margin-bottom: 10px;
+      }
+
+      input[type="submit"] {
+          border: none;
+          background-color: #cdd4ff;
+          color: white;
+          cursor: pointer;
+          padding: 10px 20px;
+          border-radius: 4px;
+      }
+
+      input[type="radio"], input[type="checkbox"] {
+          margin-right: 5px;
+      }
+
+      label {
+          font-weight: bold;
+          color: #000934;
+      }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="project3">
+      <h3>Registration Form</h3>
+
+      <!-- Registration Form -->
+      <div class="form-container">
+          <h3>Register</h3>
+          <p>This registration form is disabled on the shared static site because it has no secure submission service.</p>
+      </div>
+  </div>
+
+</body>
+</html>
+  </div>
+<div id="project4" class="container" style="margin-top: 50px;">
+<h2>Project 4</h2> 
+      
+          <style>
+              h1 {
+                  margin-bottom: 20px;
+              }
+              .nav {
+                  margin-bottom: 20px;
+              }
+              .nav button {
+                  margin: 5px;
+                  padding: 10px 20px;
+                  font-size: 16px;
+                  cursor: pointer;
+              }
+              svg {
+                  margin-top: 20px;
+              }
+              .collar {
+                  fill: rgb(167, 108, 216);
+                  stroke: #000;
+                  stroke-width: 2;
+              }
+              .collar-circle {
+                  fill: rgb(198, 198, 198);
+              }
+              .grass {
+                  fill: #299829;
+              }
+              .tennis-ball {
+                  fill: #ffffff;
+                  stroke: #000000;
+                  stroke-width: 2;
+              }
+          </style>
+          <h1>Woof Woof!</h1>
+
+          <div class="nav">
+              <button onclick="window.location.href='assets/placeholder.svg'">Dog 1 photo not included</button>
+              <button onclick="window.location.href='assets/placeholder.svg'">Dog 2 photo not included</button>
+              <button onclick="window.location.href='assets/placeholder.svg'">Dog 3 photo not included</button>
+          </div>
+
+      
+          <svg width="400" height="400" viewBox="0 0 400 400" style="border: 1px solid black;">
+              <!-- Body -->
+              <ellipse cx="200" cy="260" rx="60" ry="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/> <!-- Cream body -->
+              
+              <!-- Grassy Ground -->
+              <rect x="0" y="290" width="500" height="105" class="grass"/>
+
+              <!-- Collar with Silver Circle -->
+              <rect x="170" y="215" width="60" height="10" class="collar"/>
+              <circle cx="200" cy="230" r="5" class="collar-circle" stroke="#000" stroke-width="2"/>
+              
+              <!-- Head -->
+              <circle cx="200" cy="180" r="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/> <!-- Cream head -->
+              
+              <!-- Eyes -->
+              <circle cx="190" cy="175" r="5" fill="#fff"/>
+              <circle cx="210" cy="175" r="5" fill="#fff"/>
+              <circle cx="190" cy="175" r="2" fill="#000"/>
+              <circle cx="210" cy="175" r="2" fill="#000"/>
+              
+              <!-- Nose -->
+              <circle cx="200" cy="195" r="4" fill="#000"/>
+              
+              <!-- Ears -->
+              <ellipse cx="175" cy="160" rx="10" ry="15" fill="#C69C6D" stroke="#000" stroke-width="2"/> <!-- Brown ear -->
+              <ellipse cx="225" cy="160" rx="10" ry="15" fill="#C69C6D" stroke="#000" stroke-width="2"/> <!-- Brown ear -->
+              
+              <!-- Tail -->
+              <path d="M 250 260 Q 300 230 230 220" stroke="#F5DEB3" stroke-width="10" fill="none"/>
+              <path d="M 250 260 Q 300 220 230 210" stroke="#C69C6D" stroke-width="10" fill="none"/> <!-- Brown tail -->
+              
+              <!-- Body -->
+              <ellipse cx="200" cy="260" rx="60" ry="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/> <!-- Cream body -->
+
+              <!-- Collar with Silver Circle -->
+              <rect x="170" y="215" width="60" height="10" class="collar"/>
+              <circle cx="200" cy="230" r="5" class="collar-circle" stroke="#000" stroke-width="2"/>
+              
+              <!-- Legs -->
+              <rect x="170" y="290" width="10" height="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/>
+              <rect x="220" y="290" width="10" height="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/>
+              <rect x="185" y="290" width="10" height="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/>
+              <rect x="205" y="290" width="10" height="30" fill="#F5DEB3" stroke="#000" stroke-width="2"/>
+              
+              <!-- Tennis Ball on the Grass -->
+              <circle cx="300" cy="340" r="15" class="tennis-ball"/>
+              <path d="M 290 330 Q 300 345 310 330" stroke="#FFF" stroke-width="2" fill="none"/>
+              <path d="M 290 350 Q 300 335 310 350" stroke="#FFF" stroke-width="2" fill="none"/>
+
+          <!-- Dog House (smaller, placed on the left) -->
+          <rect x="20" y="230" width="70" height="70" fill="#8B4513" stroke="#000" stroke-width="2"/>
+          <polygon points="20,230 55,200 90,230" fill="#A0522D" stroke="#000" stroke-width="2"/>
+          <rect x="50" y="250" width="15" height="35" fill="#000" />
+
+      <!-- Clouds -->
+      <g>
+          <ellipse cx="80" cy="80" rx="30" ry="20" fill="white" />
+          <ellipse cx="110" cy="80" rx="30" ry="20" fill="white" />
+          <ellipse cx="95" cy="70" rx="30" ry="20" fill="white" />
+          <ellipse cx="250" cy="50" rx="40" ry="25" fill="white" />
+          <ellipse cx="290" cy="50" rx="40" ry="25" fill="white" />
+          <ellipse cx="270" cy="40" rx="40" ry="25" fill="white" />
+      </g>
+
+          </svg>
+      <!-- I love Dog <3-->
+          </div>
+<div id="project5" class="container" style="margin-top: 50px;">
+<h2>Project 5</h2>
+
+                          <meta charset="UTF-8">
+                          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                          <title></title>
+                          <style>
+                              .box {
+                                  border-style: solid;
+                                  border-width: 10px;
+                                  border-color: #0022ff;
+                                  background-color: #c4e3ff;
+                                  background-image: url('assets/placeholder.svg');
+                                  padding: 60px;
+                                  margin: 40px 0;
+                              }
+                      
+                              .custom-list {
+                                  list-style-type: circle;
+                                  list-style-image: none;
+                                  padding-left: 40px;
+                              }
+                      
+                              .styled-link {
+                                  text-decoration: none;
+                                  color: #30307e;
+                              }
+                      
+                              .styled-link:hover {
+                                  text-decoration: line;
+                              }
+                          </style>
+                      </head>
+                      <body>
+                          <h1>Things to do</h1>
+                          <div class="box">
+                              <p><h2></h2></p>
+                          </div>
+                      
+                          <ul class="custom-list">
+                              <p><h3>Things to do</h3></p>
+                              <li>Notes</li>
+                              <li>Do assignments</li>
+                              <li>Reveiw</li>
+                          </ul>
+                      </body>
+                      </html>
+                    </div>
+                    <div id="project6" class="container" style="margin-top: 50px;">
+                      <h2>Project 6</h2>
+                      <h3>to be continued</h3>
+                    </div>
+    <div class="container" id="achievements">
+      <h2>Achievements</h2>
+      <p>My awards include academic honors and recognition in research for our papers and proposals. Notably, I received an award in our research as part of a group.</p>
+  
+      <section>
+        <div class="achievement-images">
+          <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+          <img src="assets/placeholder.svg" alt="Photo not included in this shared version" class="achievement-image">
+          <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+          <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+          <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+          <img src="assets/placeholder.svg"alt="Photo not included in this shared version" class="achievement-image">
+        </div>
+      </section>
+    </div>
+    
+    <style>
+      /* Container for the achievement images */
+      .achievement-images {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+    
+      /* Style for the images */
+      .achievement-image {
+        width: 8rem; /* Width: 8x8 */
+        height: 8rem; /* Height: 8x8 */
+        object-fit: cover; /* Ensures images fit within the box */
+        border-radius: 8px; /* Optional rounded corners */
+        border: 1px solid #ddd; /* Optional border for clarity */
+      }
+    </style>
+</div>
+    <style>
+      /* Container for the achievement images */
+      .achievement-images {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+    
+      /* Style for the images */
+      .achievement-image {
+        width: 8rem; /* Width: 8x8 */
+        height: 8rem; /* Height: 8x8 */
+        object-fit: cover; /* Ensures images fit within the box */
+        border-radius: 8px; /* Optional rounded corners */
+        border: 1px solid #ddd; /* Optional border for clarity */
+      }
+    </style>
+</div>
+  </section>
+  <div class="container" id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to reach out to me on:</p>
+    <p class="social-links">
+        Facebook: <a href="https://www.facebook.com/hannah.broqueza.92?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Hannah Kirstelle Broqueza</a> <br>
+        Twitter:  <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter</a>
+        
+        <p class="Gmail"></p>
+        <div style="text-align: center;">Gmail</div>
+         <a href="mailto:hannahkirstellebroqueza@gmail.com">hannahkirstellebroqueza@gmail.com</a> <br> 
+                  <a href="mailto:hannahkirstelleba@gmail.com">hannahkirstelleba@gmail.com</a> <br>    
+                  <a href="mailto:mitzukirei915@gmail.com">mitzukirei915@gmail.com</a> <br>                                                                                                                                                                                              
+        <p class="contact number">
+            <h2>Contact Number: <p> Smart: 09684541538 </p></h2>
+          </div>
+</div>
+<footer>
+    <p>@ 2024 Hannah Kirstelle M. Broqueza</p>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
+

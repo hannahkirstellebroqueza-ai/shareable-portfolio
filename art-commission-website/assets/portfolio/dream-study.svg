@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#b9a2df"/>
+      <stop offset=".58" stop-color="#efb8e3"/>
+      <stop offset="1" stop-color="#f8d7ce"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#8d7bc3"/>
+      <stop offset="1" stop-color="#526d9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="580" fill="#f7eaf7"/>
+  <rect x="28" y="28" width="664" height="524" rx="20" fill="url(#sky)"/>
+  <circle cx="542" cy="158" r="63" fill="#fff0d6"/>
+  <circle cx="542" cy="158" r="81" fill="#fff0d6" opacity=".18"/>
+  <path d="M28 342 140 250l74 70 106-128 100 117 67-73 205 144v172H28z" fill="#9985c2" opacity=".74"/>
+  <path d="m28 384 123-81 101 80 95-99 103 85 77-56 165 100v139H28z" fill="#756fa8"/>
+  <path d="M28 390q164-38 332 3t332-2v161H28z" fill="url(#water)"/>
+  <path d="M78 444q82-19 165 0m55 42q97-17 171 2m34-43q76-15 115-2" fill="none" stroke="#c7d7f0" stroke-linecap="round" stroke-width="8" opacity=".55"/>
+  <g fill="#fff8e9">
+    <path d="m147 133 6 17 17 6-17 6-6 17-6-17-17-6 17-6z"/>
+    <path d="m341 98 4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+    <path d="m634 250 5 13 13 5-13 5-5 13-5-13-13-5 13-5z"/>
+  </g>
+  <g fill="#8a559e">
+    <rect x="106" y="321" width="20" height="42" rx="10"/><circle cx="116" cy="315" r="15"/>
+    <rect x="604" y="345" width="18" height="44" rx="9"/><circle cx="613" cy="338" r="14"/>
+  </g>
+  <g fill="#f6c6e8" opacity=".8">
+    <path d="m100 311 15-22 15 22z"/><path d="m594 334 17-25 17 25z"/>
+  </g>
+  <rect x="57" y="488" width="150" height="5" rx="3" fill="#d9c9ed" opacity=".75"/>
+</svg>

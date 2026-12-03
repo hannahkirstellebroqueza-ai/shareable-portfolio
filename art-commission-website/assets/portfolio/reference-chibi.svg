@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 192" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="hair" x2="0" y2="1">
+      <stop stop-color="#68453d"/>
+      <stop offset="1" stop-color="#392b32"/>
+    </linearGradient>
+    <linearGradient id="blue" x2="1" y2="1">
+      <stop stop-color="#7895dc"/>
+      <stop offset="1" stop-color="#4f65af"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mascot-head { transform-box: fill-box; transform-origin: 50% 88%; animation: head-bob 3.4s ease-in-out infinite; }
+    .mascot-eyes { transform-box: fill-box; transform-origin: center; animation: blink 5s steps(1, end) infinite; }
+    @keyframes head-bob { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-1.5deg); } }
+    @keyframes blink { 0%, 93%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.12); } }
+    @media (prefers-reduced-motion: reduce) { .mascot-head, .mascot-eyes { animation: none; } }
+  </style>
+  <g stroke="#292b48" stroke-width="2.5" stroke-linejoin="miter">
+    <path d="M37 49 24 43 21 31 26 23 42 27 50 36 42 52Z" fill="#1848dc"/>
+    <path d="M24 28 33 31 42 38 38 44 27 40Z" fill="#3269f2"/>
+    <path d="m36 39 9-9 10 2 5 9-13 12z" fill="#1850d7"/>
+    <path d="m43 36 8-4 4 6-8 7z" fill="#81b7ff" stroke="none"/>
+  </g>
+  <g class="mascot-head">
+  <path d="M38 31 43 21 55 17 75 17 89 23 96 33 99 50 96 67 101 81 96 91 99 101 93 111 86 108 84 96 80 82 43 83 39 99 34 107 26 103 29 91 25 82 30 70 29 53Z" fill="#302b3b" stroke="#26263c" stroke-width="3" stroke-linejoin="miter"/>
+  <path d="M41 32 47 23 57 20 74 20 86 25 92 34 94 48 89 55 89 71 94 83 89 92 84 86 82 76 43 76 40 88 34 96 30 91 34 80 31 69 34 54Z" fill="url(#hair)"/>
+  <path d="M47 24 58 21 72 22 82 26 89 33 85 36 73 32 61 34 52 41 43 53 38 52 39 39Z" fill="#754d3e"/>
+  <path d="m53 26 13-3 13 4 7 6-3 3-12-5-12 3-10 8-5-1 5-9z" fill="#91604a"/>
+  <path d="m57 25 3-2 2 1-3 3zm19 1 4 2-1 2-4-2zm-27 9 6-5 2 2-6 6z" fill="#b17a56"/>
+  <path d="M49 29h7v2h-7zm5-4h5v2h-5zm13-2h6v2h-6zm9 3h7v2h-7zm6 4h4v2h-4z" fill="#c18a61"/>
+  <path d="M47 34h4v3h-4zm-4 7h3v5h-3zm41-8h3v5h-3zm3 8h3v5h-3z" fill="#a16b50"/>
+  <path d="M51 31h2v7h-2zm24-4h2v5h-2z" fill="#d09a6b"/>
+  <path d="M39 54h4v7h-4zm-3 12h4v7h-4zm51-8h3v7h-3zm2 12h3v7h-3z" fill="#a16a4d"/>
+  <path d="M40 77h4v4h-4zm-6 11h4v5h-4zm51-7h4v5h-4zm4 10h4v4h-4z" fill="#4a3435"/>
+  <path d="M47 34 60 34 71 38 79 42 84 50 82 58 79 67 74 73 67 76 54 74 46 69 42 61 40 50Z" fill="#f3cdbd"/>
+  <path d="M44 47 49 39 55 35 59 38 57 44 52 50 48 58 44 70 39 77 35 75 39 62Z" fill="#4a3435"/>
+  <path d="m47 47 5-8 4-2-2 7-5 7-5 11-2 8-3 2 3-13z" fill="#98634a"/>
+  <path d="M65 36 76 40 83 47 84 53 80 57 77 51 71 47 64 44Z" fill="#e5b74f"/>
+  <path d="m68 37 8 3 5 5-2 2-7-5-6-2z" fill="#ffdf79"/>
+  <path d="M78 52h4v7h-4zm-4 7h4v5h-4zm-5-13h4v4h-4z" fill="#f3ce69"/>
+  <path d="M38 58 42 53 46 56 43 66 40 77 35 84 31 81 34 72Z" fill="#65433a"/>
+  <path d="m35 79 6-8-2 10-5 7-4-1zM84 67l5 4-1 10 5 8-4 6-5-7-3-10z" fill="#83543f"/>
+  <path d="M45 52 50 50 55 51 57 54 51 55 47 56Z" fill="#453137"/>
+  <path d="M66 51 71 49 77 51 79 54 72 55 67 54Z" fill="#453137"/>
+  <g class="mascot-eyes">
+  <path d="M45 56 51 54 56 56 57 65 53 69 47 68 44 64Z" fill="#fff5ec"/>
+  <path d="M67 55 73 53 78 56 79 64 75 68 69 67 66 63Z" fill="#fff5ec"/>
+  <path d="M48 57 53 56 55 59 55 65 52 67 48 65Z" fill="#8a5d50"/>
+  <path d="M70 56 75 56 77 59 77 65 74 67 70 65Z" fill="#8a5d50"/>
+  <path d="M49 61h2v3h-2zm22-1h2v3h-2z" fill="#b98169"/>
+  <path d="M50 58h3v7h-3zm22 0h3v7h-3z" fill="#292734"/>
+  <path d="m48 58 2-2 2 2zm22 0 2-2 2 2z" fill="#fff"/>
+  <path d="m53 58 2 1-1 2h-2zm22-1 2 1-1 2h-2z" fill="#fff"/>
+  </g>
+  <path d="M44 54h12m10 0h13" fill="none" stroke="#44313a" stroke-width="2"/>
+  <path d="M45 70 51 72 55 71m13 0 5 1 5-2" fill="none" stroke="#d78991" stroke-width="1.5"/>
+  <path d="M49 73 58 75 67 74 75 72" fill="none" stroke="#e4a5a1" stroke-width="1"/>
+  <path d="M62 65h2v3h-2z" fill="#d99d8d"/>
+  <path d="M46 66h3v2h-3zm31-1h3v2h-3z" fill="#efb2ab"/>
+  <path d="M35 72h4v14h-4zm-5 5h14v4H30z" fill="#813cc1"/>
+  <path d="M36 74h2v3h-2zm-4 6h3v2h-3zm9 0h2v2h-2z" fill="#e9c8ff"/>
+  <path d="M34 87h6v5h-6z" fill="#b57be0"/>
+  </g>
+  <rect x="39" y="66" width="4" height="2" fill="#e99c9f"/>
+  <rect x="80" y="65" width="4" height="2" fill="#e99c9f"/>
+  <path d="M39 78 33 81 30 95 35 104 42 101 45 87 48 82Z" fill="#45424d"/>
+  <path d="M76 79 84 82 88 96 83 104 76 100 74 87Z" fill="#45424d"/>
+  <path d="M41 81 49 79 58 82 66 82 76 79 82 82 78 91 73 93 49 92 43 89Z" fill="#f7f1eb"/>
+  <path d="M51 80h25v4H51zm2 7h23v3H53z" fill="#6c8ddd"/>
+  <path d="M57 81h5v4h-5zm9 0h5v4h-5z" fill="#30334f"/>
+  <path d="M38 88 82 88 88 103 82 115 39 115 33 103Z" fill="#3d4266"/>
+  <path d="M43 90 78 90 82 102 78 111 43 111 39 102Z" fill="url(#blue)"/>
+  <path d="M46 91 53 91 51 109 44 109Z" fill="#414c82"/>
+  <path d="M70 91 78 91 81 104 76 109 72 105Z" fill="#5269b0"/>
+  <path d="M55 91h14v4H55z" fill="#eef0f4"/>
+  <path d="m57 95 5 4 5-4 4 3-5 6h-8l-5-6z" fill="#cbd5ea"/>
+  <path d="M53 94h4v3h-4zm18 0h4v3h-4z" fill="#f8f6f1"/>
+  <path d="M61 99h4v11h-4z" fill="#313650"/>
+  <path d="M59 104h8v2h-8zm0 5h8v2h-8z" fill="#e7edf4"/>
+  <path d="M47 98h5v2h-5zm29 0h5v2h-5z" fill="#88a4e7"/>
+  <path d="M48 104h4v2h-4zm29 0h4v2h-4z" fill="#35416f"/>
+  <path d="M45 107h10v2H45zm20 0h11v2H65z" fill="#596b9e"/>
+  <path d="M58 107h12v5H58z" fill="#cbd0dc"/>
+  <path d="M61 108h6v3h-6z" fill="#65739a"/>
+  <path d="M37 89h6v5h-6zm39 0h6v5h-6z" fill="#6986d0"/>
+  <path d="M39 94h4v5h-4zm38 0h4v5h-4z" fill="#d9e3f2"/>
+  <path d="M35 97 30 102 31 114 37 119 42 115 40 108 44 101Z" fill="#f1c8b5"/>
+  <path d="M82 97 88 102 88 114 83 119 78 115 80 107 76 101Z" fill="#f1c8b5"/>
+  <path d="M33 97h9l4 4-3 5-8-3z" fill="#3f466d"/>
+  <path d="M76 101 81 97h9l-2 6-9 3z" fill="#3f466d"/>
+  <path d="M34 111 41 112 39 117 35 118Z" fill="#e4b19e"/>
+  <path d="M80 112 87 111 86 118 82 118Z" fill="#e4b19e"/>
+  <path d="M39 111h43l7 16-10 10H43l-10-10Z" fill="#303651" stroke="#282b44" stroke-width="2.5"/>
+  <path d="M42 113h37l6 13-8 7H45l-8-7Z" fill="#56618b"/>
+  <path d="M43 116h34l-2 6H45z" fill="#414a76"/>
+  <path d="m39 124 8 2-4 11-8-4zm13 3 8 1-2 12h-8zm15 1 8-2 4 10-8 4zm-2-1h4v11h-4z" fill="#6874a0"/>
+  <path d="M45 127h7m9 2h7m10-4h5" stroke="#8c96bb" stroke-width="1.5"/>
+  <path d="M43 120h5v3h-5zm10 5h4v3h-4zm17-2h4v3h-4zm7 7h4v3h-4z" fill="#9da8c7"/>
+  <path d="M46 132h4v2h-4zm13-1h4v2h-4zm12-2h4v2h-4z" fill="#454f7b"/>
+  <path d="M48 136h10v5H48zm16 0h10v5H64z" fill="#f2cdbd"/>
+  <path d="M50 140h8v17h-8zm16 0h8v17h-8z" fill="#f5eee7"/>
+  <path d="M50 144h8v3h-8zm16 0h8v3h-8z" fill="#b9c3d6"/>
+  <path d="M49 149h10v2H49zm16 0h10v2H65z" fill="#fffaf0"/>
+  <path d="M49 153h10v5H49zm16 0h10v5H65z" fill="#e0b760"/>
+  <path d="M47 157h14v23H47zm16 0h14v23H63z" fill="#d7d4be" stroke="#43445e" stroke-width="2"/>
+  <path d="M49 159h10v17H49zm16 0h10v17H65z" fill="#ebe8d8"/>
+  <path d="M49 160h2v3h-2zm9 1h2v3h-2zm7-1h2v3h-2zm9 1h2v3h-2z" fill="#a9a58f"/>
+  <path d="M51 163h7m-6 3h6m-5 3h5m8-6h7m-6 3h6m-5 3h5" stroke="#aaa48f" stroke-width="1.2"/>
+  <path d="M48 171h3v3h-3zm12-2h2v4h-2zm4 0h2v4h-2zm12 2h2v3h-2z" fill="#d2c8a9"/>
+  <path d="M47 174h14v5H47zm16 0h14v5H63z" fill="#a5a39a"/>
+  <path d="M48 178h13v4H48zm15 0h13v4H63z" fill="#646879"/>
+  <path d="M50 161v10m4-10v10m16-10v10" stroke="#999b98" stroke-width="1"/>
+  <path d="M49 164h9m7 0h10m-26 4h9m7 0h10" stroke="#b6ae96" stroke-width="1"/>
+  <path d="M33 109h4v6h-4zm51-3h4v7h-4z" fill="#9a6047"/>
+  <path d="M47 24h7v2h-7zm9-4h4v2h-4zm18 3h7v2h-7z" fill="#b9835d"/>
+  <path d="M27 29h3v5h-3zm13 13h3v4h-3z" fill="#83b9ff"/>
+</svg>
