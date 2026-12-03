@@ -24,6 +24,10 @@
 		box-sizing: border-box
 	}
 
+	.online-version-banner {
+		display: none
+	}
+
 	.owner-input {
 		position: absolute;
 		width: 1px;
