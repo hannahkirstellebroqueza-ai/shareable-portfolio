@@ -1506,10 +1506,11 @@
 
 	@media(max-width:900px) {
 		html {
-			scroll-padding-top: 190px
+			scroll-padding-top: 20px
 		}
 
 		.topbar {
+			position: static;
 			height: auto;
 			min-height: 68px;
 			flex-wrap: wrap;
@@ -1562,7 +1563,7 @@
 
 	@media(max-width:620px) {
 		html {
-			scroll-padding-top: 220px
+			scroll-padding-top: 20px
 		}
 
 		.owner-options {
